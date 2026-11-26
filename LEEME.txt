@@ -1,0 +1,1 @@
+Entorno TEST. Usar solo datos ficticios. No sustituir archivos del repositorio ef360 original.
